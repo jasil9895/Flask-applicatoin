@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <span class="badge">Flask 3</span>
+    <h1>Flask Application Ready</h1>
+    <p>Your Flask web application is up and running using the application factory pattern and blueprints.</p>
+
+    <div class="endpoints">
+        <h2>Available Endpoints</h2>
+        <ul>
+            <li><a href="{{ url_for('main.index') }}"><code>GET /</code></a> — Home page</li>
+            <li><a href="{{ url_for('main.health') }}"><code>GET /health</code></a> — Health check JSON</li>
+            <li><a href="{{ url_for('main.api_hello', name='Developer') }}"><code>GET /api/hello?name=Developer</code></a> — Sample JSON API</li>
+        </ul>
+    </div>
+</section>
+{% endblock %}
